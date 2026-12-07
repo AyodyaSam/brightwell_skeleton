@@ -1,0 +1,121 @@
+DIM_ACCOUNT_PRODUCT_KEY,ACCOUNT_PRODUCT_ID,ACCOUNT_PRODUCT_NAME,DIM_BRAND_KEY,EAN,MAP_PRICE,PRODUCT_URL,DIM_RETAILER_KEY
+1,800001,Brightwell Multi-Surface Spray 750ml,501,5079656044369,3.22,https://www.amazon.co.uk/dp/B0YQQ5CZGD,101
+2,800001,Brightwell Multi-Surface Spray 750ml,501,5079656044369,3.22,https://www.tesco.com/groceries/en-GB/products/573831080,102
+3,800001,Brightwell Multi-Surface Spray 750ml,501,5079656044369,3.22,https://www.sainsburys.co.uk/gol-ui/product/978060115,103
+4,800001,Brightwell Multi-Surface Spray 750ml,501,5079656044369,3.22,https://www.ocado.com/products/762177132,104
+5,800002,Brightwell Antibacterial Wipes 80pk,501,5080745787474,2.76,https://www.amazon.co.uk/dp/B01TE4RTNG,101
+6,800002,Brightwell Antibacterial Wipes 80pk,501,5080745787474,2.76,https://www.tesco.com/groceries/en-GB/products/934088488,102
+7,800002,Brightwell Antibacterial Wipes 80pk,501,5080745787474,2.76,https://www.sainsburys.co.uk/gol-ui/product/803410709,103
+8,800002,Brightwell Antibacterial Wipes 80pk,501,5080745787474,2.76,https://www.ocado.com/products/679478607,104
+9,800003,Brightwell Glass Cleaner 500ml,501,5084048545193,2.3,https://www.amazon.co.uk/dp/B0URRHDU6C,101
+10,800003,Brightwell Glass Cleaner 500ml,501,5084048545193,2.3,https://www.tesco.com/groceries/en-GB/products/872462163,102
+11,800003,Brightwell Glass Cleaner 500ml,501,5084048545193,2.3,https://www.sainsburys.co.uk/gol-ui/product/844868053,103
+12,800003,Brightwell Glass Cleaner 500ml,501,5084048545193,2.3,https://www.ocado.com/products/349083724,104
+13,800004,Brightwell Multi-Surface Refill 1.5L,501,5078227896606,5.06,https://www.amazon.co.uk/dp/B0XZNC9R6Z,101
+14,800004,Brightwell Multi-Surface Refill 1.5L,501,5078227896606,5.06,https://www.tesco.com/groceries/en-GB/products/800545146,102
+15,800004,Brightwell Multi-Surface Refill 1.5L,501,5078227896606,5.06,https://www.sainsburys.co.uk/gol-ui/product/783909496,103
+16,800004,Brightwell Multi-Surface Refill 1.5L,501,5078227896606,5.06,https://www.ocado.com/products/275174836,104
+17,800005,Brightwell Bathroom Mousse 500ml,501,5052004890334,3.45,https://www.amazon.co.uk/dp/B0SBUF1Z71,101
+18,800005,Brightwell Bathroom Mousse 500ml,501,5052004890334,3.45,https://www.tesco.com/groceries/en-GB/products/429978390,102
+19,800005,Brightwell Bathroom Mousse 500ml,501,5052004890334,3.45,https://www.sainsburys.co.uk/gol-ui/product/469765318,103
+20,800005,Brightwell Bathroom Mousse 500ml,501,5052004890334,3.45,https://www.ocado.com/products/393242821,104
+21,800006,Brightwell Limescale Remover 750ml,501,5043341373542,2.99,https://www.amazon.co.uk/dp/B0CR3GREZS,101
+22,800006,Brightwell Limescale Remover 750ml,501,5043341373542,2.99,https://www.tesco.com/groceries/en-GB/products/397176699,102
+23,800006,Brightwell Limescale Remover 750ml,501,5043341373542,2.99,https://www.sainsburys.co.uk/gol-ui/product/304218413,103
+24,800006,Brightwell Limescale Remover 750ml,501,5043341373542,2.99,https://www.ocado.com/products/608049903,104
+25,800007,Brightwell Toilet Gel 750ml,501,5049343672698,2.53,https://www.amazon.co.uk/dp/B0YF4XZDL2,101
+26,800007,Brightwell Toilet Gel 750ml,501,5049343672698,2.53,https://www.tesco.com/groceries/en-GB/products/849033820,102
+27,800007,Brightwell Toilet Gel 750ml,501,5049343672698,2.53,https://www.sainsburys.co.uk/gol-ui/product/491695000,103
+28,800007,Brightwell Toilet Gel 750ml,501,5049343672698,2.53,https://www.ocado.com/products/824287920,104
+29,800008,Brightwell Shower Spray 500ml,501,5044873054112,2.76,https://www.amazon.co.uk/dp/B06KJZXE4G,101
+30,800008,Brightwell Shower Spray 500ml,501,5044873054112,2.76,https://www.tesco.com/groceries/en-GB/products/824409200,102
+31,800008,Brightwell Shower Spray 500ml,501,5044873054112,2.76,https://www.sainsburys.co.uk/gol-ui/product/106626042,103
+32,800008,Brightwell Shower Spray 500ml,501,5044873054112,2.76,https://www.ocado.com/products/808231938,104
+33,800009,Brightwell Dishwasher Tabs 40pk,501,5069836577092,7.36,https://www.amazon.co.uk/dp/B0SZK2URTV,101
+34,800009,Brightwell Dishwasher Tabs 40pk,501,5069836577092,7.36,https://www.tesco.com/groceries/en-GB/products/133536080,102
+35,800009,Brightwell Dishwasher Tabs 40pk,501,5069836577092,7.36,https://www.sainsburys.co.uk/gol-ui/product/225817298,103
+36,800009,Brightwell Dishwasher Tabs 40pk,501,5069836577092,7.36,https://www.ocado.com/products/320933049,104
+37,800010,Brightwell Washing Up Liquid 900ml,501,5070156266560,2.02,https://www.amazon.co.uk/dp/B0DYS5VC2V,101
+38,800010,Brightwell Washing Up Liquid 900ml,501,5070156266560,2.02,https://www.tesco.com/groceries/en-GB/products/671246487,102
+39,800010,Brightwell Washing Up Liquid 900ml,501,5070156266560,2.02,https://www.sainsburys.co.uk/gol-ui/product/608835992,103
+40,800010,Brightwell Washing Up Liquid 900ml,501,5070156266560,2.02,https://www.ocado.com/products/598221459,104
+41,800011,Brightwell Kitchen Degreaser 750ml,501,5060328644466,2.99,https://www.amazon.co.uk/dp/B03LWBMQ9H,101
+42,800011,Brightwell Kitchen Degreaser 750ml,501,5060328644466,2.99,https://www.tesco.com/groceries/en-GB/products/348893497,102
+43,800011,Brightwell Kitchen Degreaser 750ml,501,5060328644466,2.99,https://www.sainsburys.co.uk/gol-ui/product/467675778,103
+44,800011,Brightwell Kitchen Degreaser 750ml,501,5060328644466,2.99,https://www.ocado.com/products/868062764,104
+45,800012,Brightwell Rinse Aid 500ml,501,5031054553727,2.58,https://www.amazon.co.uk/dp/B03B5K7KQY,101
+46,800012,Brightwell Rinse Aid 500ml,501,5031054553727,2.58,https://www.tesco.com/groceries/en-GB/products/213652661,102
+47,800012,Brightwell Rinse Aid 500ml,501,5031054553727,2.58,https://www.sainsburys.co.uk/gol-ui/product/601328936,103
+48,800012,Brightwell Rinse Aid 500ml,501,5031054553727,2.58,https://www.ocado.com/products/554513945,104
+49,800013,Brightwell Laundry Pods 30pk,501,5069788218628,6.9,https://www.amazon.co.uk/dp/B02PPQ3LFM,101
+50,800013,Brightwell Laundry Pods 30pk,501,5069788218628,6.9,https://www.tesco.com/groceries/en-GB/products/120440865,102
+51,800013,Brightwell Laundry Pods 30pk,501,5069788218628,6.9,https://www.sainsburys.co.uk/gol-ui/product/195528324,103
+52,800013,Brightwell Laundry Pods 30pk,501,5069788218628,6.9,https://www.ocado.com/products/181043074,104
+53,800014,Brightwell Bio Liquid 1.3L,501,5075012341552,5.52,https://www.amazon.co.uk/dp/B0ZR0F6T7F,101
+54,800014,Brightwell Bio Liquid 1.3L,501,5075012341552,5.52,https://www.tesco.com/groceries/en-GB/products/547597067,102
+55,800014,Brightwell Bio Liquid 1.3L,501,5075012341552,5.52,https://www.sainsburys.co.uk/gol-ui/product/726688336,103
+56,800014,Brightwell Bio Liquid 1.3L,501,5075012341552,5.52,https://www.ocado.com/products/546063283,104
+57,800015,Brightwell Non-Bio Liquid 1.3L,501,5044291910348,5.52,https://www.amazon.co.uk/dp/B0RJLZXWN8,101
+58,800015,Brightwell Non-Bio Liquid 1.3L,501,5044291910348,5.52,https://www.tesco.com/groceries/en-GB/products/408331696,102
+59,800015,Brightwell Non-Bio Liquid 1.3L,501,5044291910348,5.52,https://www.sainsburys.co.uk/gol-ui/product/206205311,103
+60,800015,Brightwell Non-Bio Liquid 1.3L,501,5044291910348,5.52,https://www.ocado.com/products/405049424,104
+61,800016,Brightwell Fabric Conditioner 1L,501,5091772262162,3.22,https://www.amazon.co.uk/dp/B08SZRK18J,101
+62,800016,Brightwell Fabric Conditioner 1L,501,5091772262162,3.22,https://www.tesco.com/groceries/en-GB/products/800875812,102
+63,800016,Brightwell Fabric Conditioner 1L,501,5091772262162,3.22,https://www.sainsburys.co.uk/gol-ui/product/335026000,103
+64,800016,Brightwell Fabric Conditioner 1L,501,5091772262162,3.22,https://www.ocado.com/products/745201169,104
+65,800017,Brightwell Floor Cleaner 1L,501,5050442535192,2.76,https://www.amazon.co.uk/dp/B01KCDR6ER,101
+66,800017,Brightwell Floor Cleaner 1L,501,5050442535192,2.76,https://www.tesco.com/groceries/en-GB/products/733628853,102
+67,800017,Brightwell Floor Cleaner 1L,501,5050442535192,2.76,https://www.sainsburys.co.uk/gol-ui/product/282127027,103
+68,800017,Brightwell Floor Cleaner 1L,501,5050442535192,2.76,https://www.ocado.com/products/749454757,104
+69,800018,Brightwell Wood Floor Polish 750ml,501,5062129761204,3.68,https://www.amazon.co.uk/dp/B0LUGR5A1S,101
+70,800018,Brightwell Wood Floor Polish 750ml,501,5062129761204,3.68,https://www.tesco.com/groceries/en-GB/products/747516659,102
+71,800018,Brightwell Wood Floor Polish 750ml,501,5062129761204,3.68,https://www.sainsburys.co.uk/gol-ui/product/696968210,103
+72,800018,Brightwell Wood Floor Polish 750ml,501,5062129761204,3.68,https://www.ocado.com/products/488883735,104
+73,800019,Brightwell Mop Refills 2pk,501,5066457795662,4.14,https://www.amazon.co.uk/dp/B0EVDYXC1Q,101
+74,800019,Brightwell Mop Refills 2pk,501,5066457795662,4.14,https://www.tesco.com/groceries/en-GB/products/808197811,102
+75,800019,Brightwell Mop Refills 2pk,501,5066457795662,4.14,https://www.sainsburys.co.uk/gol-ui/product/137452756,103
+76,800019,Brightwell Mop Refills 2pk,501,5066457795662,4.14,https://www.ocado.com/products/261510848,104
+77,800020,Brightwell Carpet Freshener 350g,501,5039687509109,2.3,https://www.amazon.co.uk/dp/B0SYEZDFV2,101
+78,800020,Brightwell Carpet Freshener 350g,501,5039687509109,2.3,https://www.tesco.com/groceries/en-GB/products/253533671,102
+79,800020,Brightwell Carpet Freshener 350g,501,5039687509109,2.3,https://www.sainsburys.co.uk/gol-ui/product/369993511,103
+80,800020,Brightwell Carpet Freshener 350g,501,5039687509109,2.3,https://www.ocado.com/products/932608105,104
+81,800021,Sparkle & Co Multi-Surface Spray 750ml,502,5062295502572,,https://www.amazon.co.uk/dp/B0RMWWLAF8,101
+82,800021,Sparkle & Co Multi-Surface Spray 750ml,502,5062295502572,,https://www.tesco.com/groceries/en-GB/products/476339421,102
+83,800021,Sparkle & Co Multi-Surface Spray 750ml,502,5062295502572,,https://www.sainsburys.co.uk/gol-ui/product/534073092,103
+84,800021,Sparkle & Co Multi-Surface Spray 750ml,502,5062295502572,,https://www.ocado.com/products/520396796,104
+85,800022,Sparkle & Co Bathroom Foam 500ml,502,5017445699992,,https://www.amazon.co.uk/dp/B02KSYSQ7F,101
+86,800022,Sparkle & Co Bathroom Foam 500ml,502,5017445699992,,https://www.tesco.com/groceries/en-GB/products/614555246,102
+87,800022,Sparkle & Co Bathroom Foam 500ml,502,5017445699992,,https://www.sainsburys.co.uk/gol-ui/product/588020201,103
+88,800022,Sparkle & Co Bathroom Foam 500ml,502,5017445699992,,https://www.ocado.com/products/526140460,104
+89,800023,Sparkle & Co Dishwasher Tabs 40pk,502,5034027809678,,https://www.amazon.co.uk/dp/B08MUT4QKA,101
+90,800023,Sparkle & Co Dishwasher Tabs 40pk,502,5034027809678,,https://www.tesco.com/groceries/en-GB/products/427310427,102
+91,800023,Sparkle & Co Dishwasher Tabs 40pk,502,5034027809678,,https://www.sainsburys.co.uk/gol-ui/product/843662730,103
+92,800023,Sparkle & Co Dishwasher Tabs 40pk,502,5034027809678,,https://www.ocado.com/products/108924576,104
+93,800024,Sparkle & Co Laundry Pods 30pk,502,5022622418009,,https://www.amazon.co.uk/dp/B06LULDYYE,101
+94,800024,Sparkle & Co Laundry Pods 30pk,502,5022622418009,,https://www.tesco.com/groceries/en-GB/products/319485925,102
+95,800024,Sparkle & Co Laundry Pods 30pk,502,5022622418009,,https://www.sainsburys.co.uk/gol-ui/product/693480370,103
+96,800024,Sparkle & Co Laundry Pods 30pk,502,5022622418009,,https://www.ocado.com/products/757266027,104
+97,800025,Sparkle & Co Floor Cleaner 1L,502,5079178274271,,https://www.amazon.co.uk/dp/B00LDW79HJ,101
+98,800025,Sparkle & Co Floor Cleaner 1L,502,5079178274271,,https://www.tesco.com/groceries/en-GB/products/133671300,102
+99,800025,Sparkle & Co Floor Cleaner 1L,502,5079178274271,,https://www.sainsburys.co.uk/gol-ui/product/227135932,103
+100,800025,Sparkle & Co Floor Cleaner 1L,502,5079178274271,,https://www.ocado.com/products/599367221,104
+101,800026,PureHome Eco Surface Spray 750ml,503,5043383005547,,https://www.amazon.co.uk/dp/B0L4R38LG8,101
+102,800026,PureHome Eco Surface Spray 750ml,503,5043383005547,,https://www.tesco.com/groceries/en-GB/products/671347978,102
+103,800026,PureHome Eco Surface Spray 750ml,503,5043383005547,,https://www.sainsburys.co.uk/gol-ui/product/361826053,103
+104,800026,PureHome Eco Surface Spray 750ml,503,5043383005547,,https://www.ocado.com/products/659673989,104
+105,800027,PureHome Bathroom Cleaner 500ml,503,5033036858150,,https://www.amazon.co.uk/dp/B0T97GFUBL,101
+106,800027,PureHome Bathroom Cleaner 500ml,503,5033036858150,,https://www.tesco.com/groceries/en-GB/products/491587353,102
+107,800027,PureHome Bathroom Cleaner 500ml,503,5033036858150,,https://www.sainsburys.co.uk/gol-ui/product/972435977,103
+108,800027,PureHome Bathroom Cleaner 500ml,503,5033036858150,,https://www.ocado.com/products/993138006,104
+109,800028,PureHome Dishwasher Tabs 40pk,503,5090250953962,,https://www.amazon.co.uk/dp/B0D146H6DT,101
+110,800028,PureHome Dishwasher Tabs 40pk,503,5090250953962,,https://www.tesco.com/groceries/en-GB/products/522590768,102
+111,800028,PureHome Dishwasher Tabs 40pk,503,5090250953962,,https://www.sainsburys.co.uk/gol-ui/product/384336146,103
+112,800028,PureHome Dishwasher Tabs 40pk,503,5090250953962,,https://www.ocado.com/products/119902759,104
+113,800029,PureHome Laundry Pods 30pk,503,5069549513684,,https://www.amazon.co.uk/dp/B02PN6D11N,101
+114,800029,PureHome Laundry Pods 30pk,503,5069549513684,,https://www.tesco.com/groceries/en-GB/products/336214463,102
+115,800029,PureHome Laundry Pods 30pk,503,5069549513684,,https://www.sainsburys.co.uk/gol-ui/product/104776364,103
+116,800029,PureHome Laundry Pods 30pk,503,5069549513684,,https://www.ocado.com/products/943131834,104
+117,800030,PureHome Floor Cleaner 1L,503,5031687351750,,https://www.amazon.co.uk/dp/B0BEC46F1G,101
+118,800030,PureHome Floor Cleaner 1L,503,5031687351750,,https://www.tesco.com/groceries/en-GB/products/639444511,102
+119,800030,PureHome Floor Cleaner 1L,503,5031687351750,,https://www.sainsburys.co.uk/gol-ui/product/747934110,103
+120,800030,PureHome Floor Cleaner 1L,503,5031687351750,,https://www.ocado.com/products/887105835,104
